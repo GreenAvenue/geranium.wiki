@@ -1,5 +1,5 @@
 Welcome to the geranium wiki!
 
-[[010_Rules]]  
-[[030_GithubActions]]  
-[[]]
+### [[Rules|010_Rules]]  
+### [[Github Actions|030_GithubActions]]  
+### [[Knowledge|100_Knowledge]]
