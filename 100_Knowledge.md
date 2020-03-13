@@ -1,5 +1,5 @@
 # Accumulate knowledge
 ## AWS
 ### LocalStack
-[[テキスト|test_page]]
+[[LocalStackでawscliを実行する手順|LocalStackでawscliを実行する手順]]
 ### CloudFormation
