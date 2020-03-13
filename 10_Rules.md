@@ -1,2 +1,2 @@
-# Rules
+# Development rules
 ## Githubブランチ戦略
